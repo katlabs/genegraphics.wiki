@@ -6,7 +6,7 @@ To upload a file, click on Data > "Choose file" under "File Import".
 #### Supported input files include:
 - TSV files from [Seed](http://pubseed.theseed.org/)
 - TSV files from [GizmoGene.com](http://www.gizmogene.com/)
-- Legacy save TSV files from V1 of Gene Graphics
+- Legacy save TSV files from v1 of Gene Graphics
 - Genbank files that include only one species
 - JSON save files exported from Gene Graphics
 
